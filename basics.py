@@ -23,3 +23,7 @@ print(a+b)
 #User input
 name = input("Enter your name : ")
 print("welcome", name)
+
+#swap Numbers
+a,b = b,a
+print(a,b)
